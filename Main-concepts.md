@@ -13,7 +13,7 @@ A module:
 * run parameters
 * use abstract storage for data reading and writing during run
 * each run has unique run_id. Run id  Module manages run ids
-* get last resource urls.
+* get last resource urls by parsing list of component artefact urls.
 
 Abstract storage interface.
-Validate resource and artifacts urls, check availability of catalog on storage.    
+Validate resource and artifacts urls, check availability of catalog on storage.
