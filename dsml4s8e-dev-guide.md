@@ -1,5 +1,10 @@
+Creating a Source Distribution
+https://docs.python.org/3/distutils/sourcedist.html
  ````bash
-# dev
+# Creating a Source Distribution 
+python setup.py sdist
+# install packages
+# dev mode
 pip install --editable .
 # update /opt/conda/lib/python3.10/site-packages
 pip install . -U
