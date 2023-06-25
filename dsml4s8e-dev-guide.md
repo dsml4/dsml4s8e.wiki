@@ -2,7 +2,7 @@ Creating a Source Distribution
 https://docs.python.org/3/distutils/sourcedist.html
  ````bash
 # Creating a Source Distribution 
-python setup.py sdist
+poetry build
 # install packages
 # dev mode
 pip install --editable .
